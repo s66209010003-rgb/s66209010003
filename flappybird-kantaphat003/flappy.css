@@ -1,0 +1,22 @@
+body {
+    background-color: black;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+}
+
+.flappy-games {
+    margin-top: 0;
+}
+
+h1 {
+    color: white;
+    position: absolute;
+    margin-top: 21rem;
+    margin-left: 29rem;
+    opacity: 0.2;
+}
+
+#board {
+    background: url("assets/images/flappybird-bg.png.jpg") center/cover no-repeat;
+}
